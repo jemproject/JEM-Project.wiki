@@ -9,4 +9,4 @@ Make sure you did allow the extensions to be uploaded. The option is set by the 
     Ony variables should be passes with attachments
 
 This can be solved by doing something like: `$tmp = explode(".", strtolower($file));
-			if (!in_array(end($tmp), $allowed)) {`
+			if (!in_array(end($tmp), $allowed)) {`  Instead of `if (!in_array(end(explode(".", strtolower($file))), $allowed)) {`
