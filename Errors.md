@@ -5,3 +5,8 @@ It's fixable by providing com_eventlist.XXXX to the line. `'onContentPrepare', a
     Extension not allowed .jpg with attachments
 
 Make sure you did allow the extensions to be uploaded. The option is set by the eventlist config button  and has to be saved.
+
+    Ony variables should be passes with attachments
+
+This can be solved by doing something like: `$tmp = explode(".", strtolower($file));
+			if (!in_array(end($tmp), $allowed)) {`
