@@ -10,3 +10,7 @@ Make sure you did allow the extensions to be uploaded. The option is set by the 
 
 This can be solved by doing something like: `$tmp = explode(".", strtolower($file));
 			if (!in_array(end($tmp), $allowed)) {`  Instead of `if (!in_array(end(explode(".", strtolower($file))), $allowed)) {`
+
+   Unable to find install package
+
+When you're uploading a big zip-file this error can be there. Instead of saying that the zip is to big it is saying "unable to find".  So you can try to upload it by FTP or remove soem files from the package.  
